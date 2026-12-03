@@ -1,0 +1,39 @@
+1
+00:00:24,513 --> 00:00:30,437
+Salut, Marinette ! Tu te souviens de notre rendez-vous ?
+Hi, Marinette! Do you remember our appointment?
+
+2
+00:00:31,437 --> 00:00:37,337
+Oui, mais j'ai oublié l'heure. Tu peux me la rappeler ?
+Yes, but I forgot the time. Can you remind me?
+
+3
+00:00:38,737 --> 00:00:43,965
+On débute à dix heures, puis on cherche Léa près de la place.
+We start at ten, then we look for Léa near the square.
+
+4
+00:00:44,065 --> 00:00:49,629
+D'accord. Je vais la saluer et te la présenter.
+Okay. I'll greet her and introduce her to you.
+
+5
+00:01:01,271 --> 00:01:06,979
+Super ! Après, tu veux rejoindre notre groupe ?
+Great! Afterward, do you want to join our group?
+
+6
+00:01:07,979 --> 00:01:12,751
+Oui, et je serai contente de revoir tout le monde.
+Yes, and I'll be happy to see everyone again.
+
+7
+00:01:12,851 --> 00:01:18,151
+À la fin, on terminera le projet et on aura fini avant midi.
+At the end, we'll finish the project and be done before noon.
+
+8
+00:01:19,551 --> 00:01:23,003
+Parfait, à tout à l'heure !
+Perfect, see you later!

@@ -1,0 +1,39 @@
+1
+00:00:21,873 --> 00:00:26,141
+Regarde ce sac : il est joli et léger.
+Look at this bag: it's pretty and lightweight.
+
+2
+00:00:27,141 --> 00:00:30,761
+Oui, mais celui-là est lourd.
+Yes, but that one is heavy.
+
+3
+00:00:32,161 --> 00:00:35,973
+Tu préfères le sac gris ou le sac marron ?
+Do you prefer the gray bag or the brown bag?
+
+4
+00:00:37,373 --> 00:00:43,369
+Le gris, s’il te plaît. Et cette écharpe rose est jolie.
+The gray one, please. And this pink scarf is pretty.
+
+5
+00:00:55,511 --> 00:01:01,315
+Oui. Le coussin est mou, mais le galet est dur et lisse.
+Yes. The cushion is soft, but the pebble is hard and smooth.
+
+6
+00:01:02,315 --> 00:01:05,671
+Et la serviette est sèche maintenant.
+And the towel is dry now.
+
+7
+00:01:07,571 --> 00:01:12,127
+Parfait ! Le sac gris est léger.
+Perfect! The gray bag is lightweight.
+
+8
+00:01:12,227 --> 00:01:17,863
+Oui, il est joli. Merci, Adrien.
+Yes, it's pretty. Thank you, Adrien.

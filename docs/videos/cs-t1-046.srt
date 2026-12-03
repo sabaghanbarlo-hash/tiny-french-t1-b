@@ -1,0 +1,39 @@
+1
+00:00:21,345 --> 00:00:27,437
+Salut Marinette ! On va visiter le musée et le château demain ?
+Hi, Marinette! Shall we visit the museum and the castle tomorrow?
+
+2
+00:00:28,437 --> 00:00:34,577
+Oui, bonne idée ! Je veux voyager à Lyon avec toi.
+Yes, good idea! I want to travel to Lyon with you.
+
+3
+00:00:35,977 --> 00:00:41,133
+J'ai réservé l'hôtel. As-tu ton passeport ?
+I booked the hotel. Do you have your passport?
+
+4
+00:00:41,233 --> 00:00:44,829
+Oui, et ma valise est prête.
+Yes, and my suitcase is ready.
+
+5
+00:00:56,471 --> 00:01:01,963
+Super ! Le guide nous attend au musée à neuf heures.
+Great! The guide is waiting for us at the museum at nine o'clock.
+
+6
+00:01:02,963 --> 00:01:06,535
+Je veux prendre une photo du château.
+I want to take a photo of the castle.
+
+7
+00:01:07,935 --> 00:01:11,891
+Un touriste prend une photo près du château.
+A tourist is taking a photo near the castle.
+
+8
+00:01:13,391 --> 00:01:16,483
+Alors, allons-y !
+Then, let's go!
