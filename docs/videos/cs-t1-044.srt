@@ -1,0 +1,39 @@
+1
+00:00:22,785 --> 00:00:26,213
+Mon portable n'a plus de batterie.
+My mobile phone has no battery left.
+
+2
+00:00:27,213 --> 00:00:31,793
+Tu peux le charger ici ; voici le chargeur.
+You can charge it here; here's the charger.
+
+3
+00:00:33,393 --> 00:00:37,445
+L'écran s'allume, mais je n'ai pas de réseau.
+Thanks. The screen turns on, but I don't have a network connection.
+
+4
+00:00:38,845 --> 00:00:44,769
+Internet fonctionne. Va sur ce site, s'il te plaît.
+The internet is working. Go to this website, please.
+
+5
+00:00:56,911 --> 00:01:01,947
+D'accord. Je télécharge l'application.
+Okay. I'm downloading the app.
+
+6
+00:01:03,347 --> 00:01:06,487
+Tu peux m'envoyer un message ?
+Can you send me a message?
+
+7
+00:01:06,587 --> 00:01:10,183
+Oui, je tape sur le clavier.
+Yes, I'm typing on the keyboard.
+
+8
+00:01:12,483 --> 00:01:16,799
+Parfait, je le reçois sur mon portable.
+Perfect, I'm receiving it on my mobile phone.

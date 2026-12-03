@@ -1,0 +1,39 @@
+1
+00:00:21,673 --> 00:00:26,157
+Marinette, il y a une urgence près du café !
+Marinette, there’s an emergency near the café!
+
+2
+00:00:27,157 --> 00:00:32,217
+Un homme est blessé. J'appelle les secours.
+A man is injured. I’m calling emergency services.
+
+3
+00:00:33,217 --> 00:00:37,893
+Oui, appelle aussi la police, s'il te plaît.
+Yes, call the police too, please.
+
+4
+00:00:39,293 --> 00:00:44,593
+Au secours ! Une ambulance, s'il vous plaît !
+Help! An ambulance, please!
+
+5
+00:00:56,235 --> 00:01:00,095
+Les pompiers arrivent pour éteindre l'incendie.
+The firefighters are coming to put out the fire.
+
+6
+00:01:01,495 --> 00:01:04,947
+Un pompier peut aider cet homme ?
+Can a firefighter help this man?
+
+7
+00:01:05,047 --> 00:01:10,179
+Oui, il va le sauver. Restons ici.
+Yes, he’s going to save him. Let’s stay here.
+
+8
+00:01:11,779 --> 00:01:17,319
+Merci, Adrien. Nous pouvons aussi aider.
+Thanks, Adrien. We can help too.
