@@ -1,0 +1,39 @@
+1
+00:00:20,805 --> 00:00:24,449
+Marinette, où allons-nous en ville ?
+Marinette, where are we going in town?
+
+2
+00:00:25,449 --> 00:00:29,597
+D’abord, au marché, s’il te plaît.
+First, to the market, please.
+
+3
+00:00:30,597 --> 00:00:35,513
+Bien sûr. Puis, à la boulangerie ?
+Of course. Then, to the bakery?
+
+4
+00:00:35,613 --> 00:00:39,305
+Oui, et à la pharmacie aussi.
+Yes, and to the pharmacy too.
+
+5
+00:00:51,347 --> 00:00:55,807
+Après, on passe devant la banque et la poste.
+After that, we pass by the bank and the post office.
+
+6
+00:00:56,807 --> 00:01:02,107
+D’accord. Le restaurant est près du cinéma.
+Okay. The restaurant is near the movie theater.
+
+7
+00:01:03,107 --> 00:01:07,495
+L’hôtel est au centre-ville, près de l’hôpital.
+The hotel is downtown, near the hospital.
+
+8
+00:01:09,095 --> 00:01:14,179
+Parfait, merci ! On y va à pied ?
+Perfect, thanks! Shall we go on foot?
