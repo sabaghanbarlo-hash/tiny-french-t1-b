@@ -1,0 +1,39 @@
+1
+00:00:21,249 --> 00:00:25,157
+Bonjour, nous avons une réservation.
+Hello, we have a reservation.
+
+2
+00:00:26,157 --> 00:00:29,393
+Oui, voici le menu.
+Yes, here is the menu.
+
+3
+00:00:30,793 --> 00:00:34,557
+Nous allons commander une entrée et un plat.
+We’re going to order a starter and a main course.
+
+4
+00:00:37,657 --> 00:00:40,749
+Tu veux aussi une boisson ?
+Do you also want a drink?
+
+5
+00:00:52,891 --> 00:00:57,327
+Oui. Est-ce que le plat est épicé ?
+Yes. Is the dish spicy?
+
+6
+00:00:58,727 --> 00:01:03,259
+Non. Je prendrai aussi un dessert.
+No. I’ll also have a dessert.
+
+7
+00:01:04,659 --> 00:01:09,647
+Parfait. L’addition, s’il vous plaît.
+Perfect. The bill, please.
+
+8
+00:01:10,647 --> 00:01:15,491
+D’accord. N’oublie pas le pourboire !
+Okay. Don’t forget the tip!

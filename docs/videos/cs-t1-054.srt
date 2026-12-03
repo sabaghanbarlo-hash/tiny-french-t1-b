@@ -1,0 +1,39 @@
+1
+00:00:22,305 --> 00:00:28,397
+Salut, Marinette ! Tu veux regarder un film ce soir ?
+Hi, Marinette! Do you want to watch a film tonight?
+
+2
+00:00:29,397 --> 00:00:34,025
+Oui, mais j’aime aussi la série que tu m’as conseillée.
+Yes, but I also like the series you recommended to me.
+
+3
+00:00:35,425 --> 00:00:41,205
+D’accord. On peut regarder la télé ou écouter la radio.
+All right. We can watch TV or listen to the radio.
+
+4
+00:00:41,305 --> 00:00:45,885
+Je préfère écouter une chanson et chanter un peu.
+I’d rather listen to a song and sing a little.
+
+5
+00:00:57,927 --> 00:01:02,003
+Après, il y a un concert au théâtre.
+Afterward, there’s a concert at the theater.
+
+6
+00:01:03,003 --> 00:01:08,447
+Super ! Un acteur joue aussi dans le spectacle ?
+Great! Is an actor performing in the show too?
+
+7
+00:01:09,447 --> 00:01:14,939
+Oui, c’est un acteur drôle. Tu aimes le théâtre ?
+Yes, he’s a funny actor. Do you like theater?
+
+8
+00:01:15,039 --> 00:01:19,835
+Oui, j’aime le théâtre. Allons-y !
+Yes, I like theater. Let’s go!

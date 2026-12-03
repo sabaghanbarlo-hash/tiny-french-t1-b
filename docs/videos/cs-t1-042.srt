@@ -1,0 +1,39 @@
+1
+00:00:20,985 --> 00:00:27,101
+Salut, Marinette ! Tu étudies dans la salle de classe ?
+Hi, Marinette! Are you studying in the classroom?
+
+2
+00:00:28,101 --> 00:00:32,297
+Oui, je suis élève et j'apprends le français.
+Yes, I'm a student and I'm learning French.
+
+3
+00:00:33,697 --> 00:00:36,813
+Le cours commence maintenant ?
+Is class starting now?
+
+4
+00:00:36,913 --> 00:00:41,085
+Oui, et la leçon est facile aujourd'hui.
+Yes, and the lesson is easy today.
+
+5
+00:00:53,127 --> 00:00:55,667
+Tu as un stylo ?
+Do you have a pen?
+
+6
+00:00:56,667 --> 00:01:00,743
+Oui, j'ai aussi un crayon dans ma trousse.
+Yes, I also have a pencil in my pencil case.
+
+7
+00:01:02,143 --> 00:01:05,115
+Tu as eu une bonne note ?
+Did you get a good grade?
+
+8
+00:01:05,215 --> 00:01:10,395
+Oui, merci ! J'ai bien étudié.
+Yes, thanks! I studied well.
