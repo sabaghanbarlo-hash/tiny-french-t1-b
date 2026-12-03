@@ -1,0 +1,39 @@
+1
+00:00:22,041 --> 00:00:26,213
+Salut Marinette, tu connais ce quartier ?
+Hi, Marinette, do you know this neighborhood?
+
+2
+00:00:27,213 --> 00:00:31,673
+Oui, ce quartier est près du centre du village.
+Yes, this neighborhood is near the center of the village.
+
+3
+00:00:33,073 --> 00:00:37,893
+Allons au centre. Quel chemin prendre ?
+Let’s go to the center. Which path should we take?
+
+4
+00:00:37,993 --> 00:00:42,285
+Suis le trottoir jusqu’au pont, s’il te plaît.
+Follow the sidewalk to the bridge, please.
+
+5
+00:00:54,327 --> 00:00:58,187
+Après le pont, on tourne au carrefour ?
+After the bridge, do we turn at the intersection?
+
+6
+00:00:59,187 --> 00:01:04,511
+Oui, puis au rond-point, prends la deuxième sortie.
+Yes, then at the roundabout, take the second exit.
+
+7
+00:01:05,911 --> 00:01:09,003
+Et la boulangerie est au coin ?
+And is the bakery on the corner?
+
+8
+00:01:09,103 --> 00:01:13,083
+Oui, juste là, au coin de la rue !
+Yes, right there, on the corner of the street!

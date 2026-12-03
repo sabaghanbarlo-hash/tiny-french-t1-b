@@ -1,0 +1,39 @@
+1
+00:00:21,465 --> 00:00:27,221
+Bonjour, Marinette. Tu as regardé la météo ?
+Hi, Marinette. Did you check the weather?
+
+2
+00:00:28,221 --> 00:00:33,449
+Oui. Le ciel est gris et il va pleuvoir.
+Yes. The sky is gray, and it’s going to rain.
+
+3
+00:00:34,849 --> 00:00:39,813
+Il y a un grand nuage. Tu vois de la neige ?
+There’s a big cloud. Do you see any snow?
+
+4
+00:00:39,913 --> 00:00:45,525
+Oui, un peu. J’espère qu’il n’y aura pas d’orage.
+Yes, a little. I hope there won’t be a thunderstorm.
+
+5
+00:00:57,167 --> 00:01:02,203
+La rivière est belle. Le lac est près d’ici.
+The river is beautiful. The lake is nearby.
+
+6
+00:01:03,203 --> 00:01:08,911
+Oui, allons-y ! Regarde cette fleur dans l’herbe.
+Yes, let’s go! Look at that flower in the grass.
+
+7
+00:01:10,311 --> 00:01:14,867
+Elle est jolie. La neige fond déjà.
+It’s pretty. The snow is already melting.
+
+8
+00:01:16,267 --> 00:01:20,055
+Rentrons avant l’orage, d’accord ?
+Let’s go home before the thunderstorm, okay?
