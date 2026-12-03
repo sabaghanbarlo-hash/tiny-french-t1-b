@@ -1,0 +1,39 @@
+1
+00:00:21,045 --> 00:00:23,465
+Tu as la clé ?
+Do you have the key?
+
+2
+00:00:24,465 --> 00:00:27,749
+Oui, elle est sous le papier.
+Yes, it’s under the paper.
+
+3
+00:00:29,149 --> 00:00:32,073
+Et le verre et la tasse ?
+And the glass and the cup?
+
+4
+00:00:33,473 --> 00:00:37,837
+Le verre est ici, et la tasse est sur la table.
+The glass is here, and the cup is on the table.
+
+5
+00:00:49,879 --> 00:00:52,275
+Où est la lampe ?
+Where is the lamp?
+
+6
+00:00:53,675 --> 00:00:58,495
+À côté du couteau, de la fourchette et de la cuillère.
+Beside the knife, the fork, and the spoon.
+
+7
+00:00:59,895 --> 00:01:02,363
+Tu as un peigne ?
+Do you have a comb?
+
+8
+00:01:03,363 --> 00:01:06,743
+Oui, et une éponge aussi.
+Yes, and a sponge too.

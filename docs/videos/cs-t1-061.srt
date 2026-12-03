@@ -1,0 +1,39 @@
+1
+00:00:21,933 --> 00:00:24,833
+Quelle est la date aujourd’hui ?
+What’s the date today?
+
+2
+00:00:25,833 --> 00:00:29,021
+Nous sommes le 12 février.
+It’s February 12.
+
+3
+00:00:30,421 --> 00:00:33,777
+Tu peux regarder le calendrier ?
+Can you look at the calendar?
+
+4
+00:00:33,877 --> 00:00:38,481
+Oui : le prochain trimestre commence en mars.
+Yes: the next term starts in March.
+
+5
+00:00:50,523 --> 00:00:54,143
+Et janvier, c’était le mois dernier ?
+And January was last month?
+
+6
+00:00:55,143 --> 00:01:00,155
+Oui. L’hiver est une saison froide.
+Yes. Winter is a cold season.
+
+7
+00:01:01,555 --> 00:01:05,391
+Tu as aimé les vacances de janvier dernier ?
+Did you enjoy last January’s vacation?
+
+8
+00:01:05,491 --> 00:01:08,247
+Oui, beaucoup !
+Yes, a lot!

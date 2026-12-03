@@ -1,0 +1,39 @@
+1
+00:00:22,461 --> 00:00:28,697
+Bonjour, Marinette. Tu as l’ordinateur et le téléphone ?
+Hi, Marinette. Do you have the computer and the phone?
+
+2
+00:00:29,697 --> 00:00:35,933
+Oui, ils sont sur le bureau. Le client arrive à dix heures.
+Yes, they’re on the desk. The client arrives at ten.
+
+3
+00:00:36,933 --> 00:00:43,193
+D’accord. La réunion est à neuf heures, puis j’ai un rendez-vous.
+Okay. The meeting is at nine, and then I have an appointment.
+
+4
+00:00:44,593 --> 00:00:49,269
+Tu peux signer ce document et mettre le dossier ici ?
+Can you sign this document and put the file here?
+
+5
+00:01:01,411 --> 00:01:07,239
+Bien sûr. J’ouvre mon agenda pour noter le rendez-vous.
+Of course. I’m opening my planner to write down the appointment.
+
+6
+00:01:08,839 --> 00:01:14,091
+Merci ! Le client veut parler de son compte.
+Thanks! The client wants to talk about their account.
+
+7
+00:01:14,191 --> 00:01:18,219
+Je prépare les documents sur l’ordinateur.
+I’m preparing the documents on the computer.
+
+8
+00:01:19,619 --> 00:01:23,071
+Parfait, à tout à l’heure !
+Perfect, see you later!

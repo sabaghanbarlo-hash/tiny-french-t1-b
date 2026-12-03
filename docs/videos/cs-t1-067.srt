@@ -1,0 +1,39 @@
+1
+00:00:21,297 --> 00:00:26,765
+Salut, Marinette. Tu révises le français ?
+Hi, Marinette. Are you reviewing French?
+
+2
+00:00:27,765 --> 00:00:31,649
+Oui, j’apprends une nouvelle langue.
+Yes, I’m learning a new language.
+
+3
+00:00:33,049 --> 00:00:35,973
+Quel mot veux-tu traduire ?
+Which word do you want to translate?
+
+4
+00:00:36,073 --> 00:00:40,125
+« Bonjour » est un mot dans une phrase.
+“Hello” is a word in a sentence.
+
+5
+00:00:52,167 --> 00:00:55,715
+Tu as une question sur la grammaire ?
+Do you have a question about grammar?
+
+6
+00:00:56,715 --> 00:01:00,983
+Oui. Où est le dictionnaire ?
+Yes. Where is the dictionary?
+
+7
+00:01:01,983 --> 00:01:07,067
+Ici. Fais un exercice, puis je te donne la réponse.
+Here. Do an exercise, then I’ll give you the answer.
+
+8
+00:01:08,667 --> 00:01:13,415
+Merci ! Je révise avec toi.
+Thanks! I’m reviewing with you.
